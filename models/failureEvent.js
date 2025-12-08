@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 
 const failureEventSchema = new mongoose.Schema(
   {
-    machineId: { type: String, required: true, index: true },
+    machineId: { type: String, index: true },
     ts: { type: Date, default: Date.now, index: true },
 
     failureType: { type: String, default: "MODEL_ANOMALY" },
